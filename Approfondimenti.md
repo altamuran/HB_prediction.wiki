@@ -1,2 +1,4 @@
 Sono stati utilizzati gli stessi dati e lo stesso tipo di elaborazione dei video per poter correlare il canale R del modello RGB con il valore di emoglobina dei soggetti sottoposti al test. Si è voluto realizzare uno studio di approfondimento su questa relazione poiché nella tipologia dei video realizzati appare subito evidente la predominanza del colore rosso.
 In questo caso il valore del coefficiente di correlazione ci mostra un lieve miglioramento: 0.555 forse dovuto alla poca ricchezza dei campioni
+Anche per questo tipo di relazione è stata creata una funzione di “predizione” che con un valore R=210 ci fornisce un valore di emoglobina stimato di 13.25.
+Di rilevante interesse è anche il risultato ottenuto dal coefficiente di discriminazione che ci mostra un piccolo miglioramento rispetto al tipo di elaborazione precedente, infatti il valore risultante è di 0.31.
