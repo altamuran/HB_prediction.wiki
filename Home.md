@@ -1,4 +1,4 @@
-Sistemi Cooperativi
+
 ERYTHEMA INDEX E LIVELLI DI EMOGLOBINA
 
 Altamura Nicola, Giglio Valentina Carmela Rita
